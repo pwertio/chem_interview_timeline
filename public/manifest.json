@@ -1,0 +1,6 @@
+{
+  "name": "면접 타임라인",
+  "short_name": "타임라인",
+  "start_url": "/",
+  "display": "standalone"
+}
